@@ -7,10 +7,10 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <Calculator className="text-2xl text-primary-blue" />
-            <h1 className="text-2xl font-bold text-gray-900">Financial Calculator Suite</h1>
+            <h1 className="text-2xl font-bold text-gray-900">Calculator & Converter Suite</h1>
           </div>
           <div className="hidden md:flex items-center space-x-4">
-            <span className="text-sm text-gray-600">Professional Financial Tools</span>
+            <span className="text-sm text-gray-600">Financial Tools & Unit Converters</span>
           </div>
         </div>
       </div>

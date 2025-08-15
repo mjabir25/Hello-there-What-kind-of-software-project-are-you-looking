@@ -1,8 +1,15 @@
-# Financial Calculator Suite
+# Calculator & Converter Suite
 
 ## Overview
 
-This is a full-stack web application that provides professional-grade financial calculators for EMI, GST, and loan calculations. Built with React on the frontend and Express.js on the backend, the application offers accurate calculations with detailed breakdowns and a mobile-friendly responsive interface.
+This is a comprehensive full-stack web application that provides professional-grade financial calculators and utility converters. Built with React on the frontend and Express.js on the backend, the application offers accurate calculations with detailed breakdowns, unit conversions, file conversion tools, and a mobile-friendly responsive interface.
+
+## Recent Changes
+
+- **December 2024**: Added Unit Converter supporting length, weight, and currency conversions
+- **December 2024**: Added File Converter for PDF to Word and image format conversions  
+- **December 2024**: Updated branding to "Calculator & Converter Suite" to reflect expanded functionality
+- **December 2024**: Reorganized homepage layout to showcase both calculators and converters
 
 ## User Preferences
 
@@ -34,8 +41,9 @@ Preferred communication style: Simple, everyday language.
 ### Component Structure
 - **Layout Components**: Header and Footer components for consistent branding
 - **Calculator Components**: Three specialized calculator components (EMI, GST, Loan)
-- **UI Components**: Comprehensive Shadcn/ui component library with consistent design system
-- **Utility Functions**: Financial calculation utilities with proper error handling
+- **Converter Components**: Unit converter (length, weight, currency) and file converter (PDF/image)
+- **UI Components**: Comprehensive Shadcn/ui component library with consistent design system  
+- **Utility Functions**: Financial calculation utilities and conversion utilities with proper error handling
 
 ### Development Workflow
 - **Monorepo Structure**: Client, server, and shared code in organized directories

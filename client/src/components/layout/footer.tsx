@@ -7,10 +7,10 @@ export default function Footer() {
         <div className="text-center">
           <div className="flex items-center justify-center space-x-2 mb-4">
             <Calculator className="text-xl" />
-            <span className="text-lg font-semibold">Financial Calculator Suite</span>
+            <span className="text-lg font-semibold">Calculator & Converter Suite</span>
           </div>
           <p className="text-gray-400 text-sm mb-4">
-            Professional financial calculators for EMI, GST, and loan calculations.
+            Professional financial calculators, unit converters, and file conversion tools.
           </p>
           <div className="flex justify-center space-x-6 text-sm text-gray-400">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

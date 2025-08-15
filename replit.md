@@ -1,15 +1,16 @@
-# Calculator & Converter Suite
+# Complete Digital Toolkit
 
 ## Overview
 
-This is a comprehensive full-stack web application that provides professional-grade financial calculators and utility converters. Built with React on the frontend and Express.js on the backend, the application offers accurate calculations with detailed breakdowns, unit conversions, file conversion tools, and a mobile-friendly responsive interface.
+This is a comprehensive full-stack web application that provides professional-grade financial calculators, utility converters, and advanced image editing tools. Built with React on the frontend and Express.js on the backend, the application offers accurate calculations with detailed breakdowns, unit conversions, file conversion tools, canvas-based image editing capabilities, and a mobile-friendly responsive interface.
 
 ## Recent Changes
 
+- **January 2025**: Added comprehensive Image Editor with crop, resize, and compress capabilities
+- **January 2025**: Updated branding to "Complete Digital Toolkit" to reflect full suite of tools
+- **January 2025**: Reorganized homepage layout to showcase calculators, converters, and image tools
 - **December 2024**: Added Unit Converter supporting length, weight, and currency conversions
-- **December 2024**: Added File Converter for PDF to Word and image format conversions  
-- **December 2024**: Updated branding to "Calculator & Converter Suite" to reflect expanded functionality
-- **December 2024**: Reorganized homepage layout to showcase both calculators and converters
+- **December 2024**: Added File Converter for PDF to Word and image format conversions
 
 ## User Preferences
 
@@ -42,8 +43,9 @@ Preferred communication style: Simple, everyday language.
 - **Layout Components**: Header and Footer components for consistent branding
 - **Calculator Components**: Three specialized calculator components (EMI, GST, Loan)
 - **Converter Components**: Unit converter (length, weight, currency) and file converter (PDF/image)
+- **Image Editor Components**: Advanced image editing tools including cropper, resizer, and compressor
 - **UI Components**: Comprehensive Shadcn/ui component library with consistent design system  
-- **Utility Functions**: Financial calculation utilities and conversion utilities with proper error handling
+- **Utility Functions**: Financial calculation utilities, conversion utilities, and canvas-based image processing functions with proper error handling
 
 ### Development Workflow
 - **Monorepo Structure**: Client, server, and shared code in organized directories

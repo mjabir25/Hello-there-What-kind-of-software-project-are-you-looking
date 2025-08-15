@@ -6,6 +6,7 @@ import GSTCalculator from "@/components/calculators/gst-calculator";
 import LoanCalculator from "@/components/calculators/loan-calculator";
 import UnitConverter from "@/components/converters/unit-converter";
 import FileConverter from "@/components/converters/file-converter";
+import ImageEditor from "@/components/image-editor/image-editor";
 
 export default function Home() {
   return (
@@ -15,9 +16,9 @@ export default function Home() {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Page Introduction */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Financial Tools & Converters</h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Professional-grade calculators for EMI, GST, and loan calculations. Plus powerful unit and file converters for all your needs.
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Complete Digital Toolkit</h2>
+          <p className="text-lg text-gray-600 max-w-4xl mx-auto">
+            Professional financial calculators, powerful unit converters, file conversion tools, and advanced image editing capabilities. Everything you need in one place.
           </p>
         </div>
 
@@ -31,12 +32,13 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Converters */}
+        {/* Converters & Tools */}
         <div className="mb-12">
-          <h3 className="text-2xl font-semibold text-gray-900 mb-6 text-center">Converters</h3>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <h3 className="text-2xl font-semibold text-gray-900 mb-6 text-center">Converters & Tools</h3>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
             <UnitConverter />
             <FileConverter />
+            <ImageEditor />
           </div>
         </div>
 
@@ -62,8 +64,8 @@ export default function Home() {
               <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <BarChart3 className="text-2xl text-primary-purple" />
               </div>
-              <h4 className="text-lg font-semibold text-gray-900 mb-2">Comprehensive Tools</h4>
-              <p className="text-gray-600 text-sm">Financial calculators, unit converters, and file conversion tools all in one place.</p>
+              <h4 className="text-lg font-semibold text-gray-900 mb-2">Comprehensive Toolkit</h4>
+              <p className="text-gray-600 text-sm">Financial calculators, unit converters, file conversion, and image editing tools all in one place.</p>
             </div>
           </div>
         </div>
